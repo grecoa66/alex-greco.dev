@@ -4,7 +4,7 @@ Hello, my name is Alex Greco. This application is my personal portfolio built wi
 
 | Layer | Technology |
 |---|---|
-| Framework | [Next.js 15](https://nextjs.org) (App Router) |
+| Framework | [Next.js 16](https://nextjs.org) (App Router) |
 | Language | [TypeScript](https://www.typescriptlang.org) |
 | Styling | [Tailwind CSS](https://tailwindcss.com) + [tailwind-merge](https://github.com/dcastil/tailwind-merge) |
 | Database | [Neon](https://neon.tech) (serverless Postgres) |
@@ -12,8 +12,7 @@ Hello, my name is Alex Greco. This application is my personal portfolio built wi
 | Deployment | [Vercel](https://vercel.com) |
 | Analytics | [Vercel Analytics](https://vercel.com/analytics) |
 | Dark mode | [next-themes](https://github.com/pacocoursey/next-themes) |
-| Code highlighting | [react-syntax-highlighter](https://github.com/react-syntax-highlighter/react-syntax-highlighter) + [highlight.js](https://highlightjs.org) |
-| Dates | [Luxon](https://moment.github.io/luxon) |
+| Code highlighting | [highlight.js](https://highlightjs.org) |
 
 ## Adding a New Blog Post to Stats Tracking
 
